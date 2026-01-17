@@ -1,0 +1,30 @@
+.button {
+  font-family: Quicksand, sans-serif;
+  font-size: 0.875rem;
+  padding: 0.625rem 0.875rem;
+  border-radius: 0.875rem;
+  border: 1px solid var(--border-strong);
+  background: #ffffff05;
+  color: var(--font);
+  cursor: pointer;
+  transition: filter 0.2s;
+
+  &:hover {
+    filter: brightness(3);
+  }
+
+  &--primary {
+    background: var(--gold-soft);
+    border-color: #d4b15a47;
+  }
+
+  &--secondary {
+    background: #78a2ff1f;
+    border-color: #78a2ff38;
+  }
+
+  &--danger {
+    background: #ff5a5a24;
+    border-color: #ff5a5a40;
+  }
+}

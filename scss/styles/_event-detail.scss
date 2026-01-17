@@ -1,0 +1,30 @@
+.event-detail {
+  &__grid {
+    display: grid;
+    grid-template-columns: 1fr; // mobil untereinander
+    gap: 1rem;
+    margin-top: 1.25rem;
+  }
+
+  @media (min-width: 768px) {
+    &__grid {
+      grid-template-columns: 1fr 1fr; // Desktop ,zwei gleich breite Spalten
+    }
+  }
+
+  &__card {
+    background: #ffffff05;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-xl);
+    padding: 1.125rem;
+  }
+
+  &__title {
+    margin: 0 0 0.75rem 0;
+    font-size: 1.125rem;
+  }
+
+  &__info {
+    line-height: 1.5;
+  }
+}

@@ -1,0 +1,66 @@
+.participant-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.participant {
+  display: grid;
+  grid-template-columns: 2.625rem 1fr auto;
+  gap: 0.75rem;
+  align-items: center;
+  padding: 0.75rem;
+  border-bottom: 1px solid var(--border);
+
+  &:last-child {
+    border-bottom: none; //beim letzten kein Border, sonst schon
+  }
+
+  &__avatar {
+    width: 2.625rem;
+    height: 2.625rem;
+    border-radius: 50%;
+    background: var(--blue-soft);
+    display: grid;
+    place-items: center;
+    font-weight: 700;
+    border: 1px solid #78a2ff38;
+  }
+
+  &__info {
+    display: grid;
+    gap: 0.125rem;
+  }
+
+  &__name {
+    font-weight: 600;
+  }
+
+  &__mail {
+    font-size: 0.75rem;
+    color: var(--muted);
+  }
+
+  &__status {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.6875rem;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: #ffffff08;
+
+    &--yes {
+      border-color: #d4b15a40;
+      color: var(--gold);
+    }
+
+    &--no {
+      border-color: #ff5a5a40;
+      color: #ff5a5a;
+    }
+
+    &--maybe {
+      border-color: #78a2ff40;
+      color: #78a2ff;
+    }
+  }
+}

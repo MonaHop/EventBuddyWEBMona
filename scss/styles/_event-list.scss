@@ -1,0 +1,47 @@
+.event-list {
+  flex: 1; // event-list ist in der sidebar, -> flex 1 sorgt dafür dass die evet-list den restlicken Platz in der Box einnimmt
+  padding: 0.625rem;
+  overflow-y: auto;
+
+  &__items {
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 0.625rem;
+  }
+}
+
+
+.event-card {
+  width: 100%;
+  padding: 0.875rem;
+  text-align: left;
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--border);
+  background: #ffffff05;
+  cursor: pointer;
+  color: var(--font);
+  font-family: Quicksand, sans-serif;
+
+
+  &--active {
+    border-color: var(--gold);
+    background: #d4b15a1a;
+    box-shadow: var(--ring);
+  }
+
+  &__title {
+    display: block;
+    margin-bottom: 0.25rem;
+    font-size: 0.9375rem;
+    font-weight: 700;
+  }
+
+  &__meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 0.75rem;
+    color: var(--muted);
+  }
+}

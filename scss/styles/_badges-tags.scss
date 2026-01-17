@@ -1,0 +1,36 @@
+.tag {
+  display: inline-block;
+  padding: 0.25rem 0.625rem;
+  font-size: 0.6875rem;
+  border-radius: 999px;
+  border: 1px solid var(--blue-soft);
+  background: var(--blue-soft);
+  margin: 0.125rem;
+
+  &--active {
+    background: var(--gold-soft);
+    border-color: var(--gold);
+    color: var(--gold);
+  }
+}
+
+
+.badge {
+  padding: 0.25rem 0.625rem;
+  font-size: 0.6875rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  text-transform: uppercase;
+
+  &--planned {
+    background: var(--gold-10);  //10 % Deckkraft
+    border-color: var(--gold-25);
+    color: var(--gold);
+  }
+
+  &--done {
+    background: var(--blue-12);
+    border-color: var(--blue-22);
+    color: var(--blue);
+  }
+}

@@ -1,0 +1,13 @@
+.loading-screen {
+  position: fixed;
+  inset: 0;  //füllt den kompletten Viewport, Abstand zu allen Seiten = 0
+  background: var(--bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 200;
+}
+
+.hidden {
+  display: none; //wird meist per JavaScript gesetzt/entfernt zb: Ladebildschirm ausblenden
+}

@@ -1,0 +1,19 @@
+//Teilnehmer zuordnen
+.assign-form {
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+
+
+  &__grid {
+    display: grid;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .assign-form__grid {
+    grid-template-columns: 1fr 1fr auto; /* Desktop */
+  }
+}

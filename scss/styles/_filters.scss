@@ -1,0 +1,37 @@
+.filters {
+  padding: 1rem;
+  border-bottom: 1px solid var(--border);
+
+  &__form {
+    display: grid;
+    gap: 0.75rem;
+  }
+
+  &__group {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__label {
+    margin-bottom: 0.25rem;
+    font-size: 0.75rem;
+    color: var(--muted);
+  }
+
+  &__select {
+    width: 100%;
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    border: 1px solid var(--border);
+    background: #1b2230;
+    color: #ffffff;
+    outline: none;
+  }
+
+  &__tags-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem;
+    margin-top: 0.25rem;
+  }
+}

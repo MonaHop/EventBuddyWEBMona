@@ -1,0 +1,95 @@
+//Event bearbeiten
+.modal {
+  position: fixed;
+  inset: 0;
+  padding: 1.25rem;
+  background: #000000cc;
+  display: none;
+  place-items: center;
+  z-index: 100;
+
+  &--visible {
+    display: grid;
+  }
+
+  &__panel {
+    width: 100%;
+    max-width: 31.25rem;
+    padding: 1.5rem;
+    background: var(--bg-elevated-2);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-2xl);
+    box-shadow: var(--shadow);
+  }
+
+  &__title {
+    margin: 0 0 1rem 0;
+    font-size: 1.25rem;
+  }
+}
+
+.event-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+
+  &__group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  &__label {
+    font-size: 0.75rem;
+    color: var(--muted);
+  }
+
+  &__input,
+  &__textarea,
+  &__select {
+    padding: 0.625rem;
+    border-radius: 0.5rem;
+    border: 1px solid var(--border);
+    background: #1b2230;
+    color: #ffffff;
+    font-family: inherit;
+    outline: none;
+  }
+
+  &__row {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.625rem;
+  }
+
+  &__tags-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    padding: 0.625rem;
+    background: #ffffff05;
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+  }
+
+  &__tag-item {
+    display: flex;
+    align-items: center;
+    gap: 0.375rem;
+    font-size: 0.75rem;
+    cursor: pointer;
+  }
+
+  &__actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.625rem;
+    margin-top: 0.75rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .event-form__row {
+    grid-template-columns: 1fr 1fr;
+  }
+}
